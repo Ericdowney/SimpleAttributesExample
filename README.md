@@ -4,7 +4,7 @@
 [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?style=for-the-badge&logo=mastodon&logoColor=white)](https://mastodon.gamedev.place/@minigamedev)
 [![YouTube](https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MiniGameDev)
 
-This repository contains the example project and full documentation for the [**SimpleAttributes** plugin]().
+This repository contains the example project and full documentation for the [**SimpleAttributes** plugin](https://www.fab.com/listings/b902963e-6aa0-4e58-a22f-c82ad35f7403).
 
 ## What it is
 
