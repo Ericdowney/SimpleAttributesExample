@@ -84,6 +84,12 @@ Uses the `bool` primitive type internally.
 
 * `Value` - Boolean value.
 
+### String Value Container
+
+Uses the `string` primitive type internally.
+
+* `Value` - String value.
+
 ## Register Attribute Definitions
 
 To register the Simple Attributes Definition asset, the `SimpleAttributesSubsystem` has the `RegisterAttributes(USimpleAttributesDefinition* Definitions)` function. You may use this in either C++ or Blueprints to register the data asset. Once registered, the corresponding attributes will be created & tracked within the subsystem.

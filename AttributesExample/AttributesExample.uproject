@@ -43,7 +43,8 @@
 				"Linux",
 				"Android",
 				"IOS"
-			]
+			],
+			"MarketplaceURL": "com.epicgames.launcher://ue/Fab/product/b902963e-6aa0-4e58-a22f-c82ad35f740"
 		}
 	]
 }

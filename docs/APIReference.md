@@ -32,12 +32,15 @@ Represents an individual attribute.
 * `float GetFloatValue() const`
 * `int32 GetIntValue() const`
 * `bool GetBoolValue() const`
+* `FString GetStringValue() const`
 * `float GetPercentage() const`
+* `float GetMaxValue() const`
 * `void IncreaseValue(float Amount, bool bBroadcastEvent = true)`
 * `void DecreaseValue(float Amount, bool bBroadcastEvent = true)`
 * `void SetFloatValue(float NewValue, bool bBroadcastEvent = true)`
 * `void SetIntValue(int32 NewValue, bool bBroadcastEvent = true)`
 * `void SetBoolValue(bool NewValue, bool bBroadcastEvent = true)`
+* `void SetStringValue(const FString NewValue, const bool bBroadcastEvent = true)`
 * `void ToggleValue(bool bBroadcastEvent = true)`
 * `void SetMinValue(float NewMinValue, bool bResetValue, bool bBroadcastEvent = true)`
 * `void SetMaxValue(float NewMaxValue, bool bResetValue = true, bool bBroadcastEvent = true)`
@@ -167,6 +170,7 @@ Holds raw value data for attributes of any type.
 * **Float Storage:** `FloatValue`, `FloatMinValue`, `FloatMaxValue`
 * **Int Storage:** `IntValue`, `IntMinValue`, `IntMaxValue`
 * **Bool Storage:** `BoolValue`
+* **String Storage:** `StringValue`
 
 ### `FSimpleAttributeDefinition`
 
